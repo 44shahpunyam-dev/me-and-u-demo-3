@@ -1,0 +1,1577 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meè &amp; U — Fine Perfumes &amp; Pure Attars</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff;
+  --ivory:#faf8f2;
+  --cream:#f3ede0;
+  --fg:#1c1b18;
+  --mu:#625d52;
+  --line:#e5ddc9;
+  --gold:#9a6f22;
+  --gl:#c9a24b;
+  --gl-hi:#dfc078;
+  --gold-tint:rgba(201,162,75,.12);
+  --sage:#5e6e46;
+  --sage-soft:#f3f5ee;
+  --ink:#1b1b19;
+  --on:#ffffff;
+  --shadow:0 14px 38px rgba(28,27,24,.06);
+  --shadow-gold:0 12px 30px rgba(154,111,34,.14);
+  --r:4px;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{height:100%;scroll-behavior:smooth;scroll-padding-top:88px}
+body{
+  margin:0;
+  min-height:100%;
+  background:var(--bg);
+  color:var(--fg);
+  font:400 16px/1.65 'Jost',sans-serif;
+  display:flex;
+  flex-direction:column;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4,.serif{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.06;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(42px,6vw,76px)}
+h2{font-size:clamp(30px,3.8vw,46px)}
+h3{font-size:24px}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{
+  outline:2px solid var(--gl);
+  outline-offset:2px;
+}
+.w{width:100%;max-width:1220px;margin:0 auto;padding:0 22px}
+.mu{color:var(--mu)}
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font:600 11.5px/1 'Jost',sans-serif;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--gold);
+}
+.eyebrow::before,.eyebrow::after{content:"";width:22px;height:1px;background:var(--gl);opacity:.75}
+.eyebrow.left::before{display:none}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;margin:10px auto 0;color:var(--gl)}
+.orn::before,.orn::after{content:"";height:1px;width:54px;background:linear-gradient(90deg,transparent,var(--gl),transparent)}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:46px;padding:0 26px;
+  border:1.5px solid var(--ink);
+  background:var(--ink);color:#fff;
+  font:600 14.5px/1 'Jost',sans-serif;letter-spacing:.06em;text-transform:uppercase;
+  cursor:pointer;border-radius:var(--r);
+  transition:transform .18s ease,background .2s ease,border-color .2s ease,color .2s ease,box-shadow .2s ease;
+}
+.btn:hover{background:var(--gold);border-color:var(--gold);box-shadow:var(--shadow-gold);transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn.o{background:transparent;color:var(--fg);border-color:var(--line)}
+.btn.o:hover{border-color:var(--gl);background:var(--ivory);color:var(--gold);box-shadow:none}
+.btn.g{background:linear-gradient(135deg,#c9a24b,#a97e2b);border-color:#b28730;color:#fff}
+.btn.g:hover{background:linear-gradient(135deg,#d6b360,#9a6f22);border-color:#9a6f22;box-shadow:var(--shadow-gold)}
+.btn.sm-b{min-height:40px;padding:0 16px;font-size:13px}
+
+/* Announcement & Header */
+.promo{
+  background:linear-gradient(90deg,#fbf8ef,#f2e9d2,#fbf8ef);
+  color:var(--fg);
+  border-bottom:1px solid var(--line);
+  text-align:center;
+  font:500 13px/1.4 'Jost',sans-serif;
+  letter-spacing:.04em;
+  padding:8px 16px;
+}
+.promo b{color:var(--gold);font-weight:600}
+.hd{
+  position:sticky;top:env(safe-area-inset-top,0px);z-index:35;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:grid;
+  grid-template-columns:1fr auto 1fr;
+  align-items:center;
+  gap:16px;
+  padding:10px 22px;
+  max-width:1220px;
+  margin:0 auto;
+}
+.nav nav{display:flex;align-items:center;gap:24px;font:500 14.5px 'Jost',sans-serif;letter-spacing:.03em}
+.nav a.l{position:relative;display:inline-flex;align-items:center;min-height:42px;transition:color .2s}
+.nav a.l::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1.5px;background:var(--gl);transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
+.nav a.l:hover,.nav a.l.act{color:var(--gold)}
+.nav a.l:hover::after,.nav a.l.act::after{transform:scaleX(1)}
+.brand-link{justify-self:center;display:flex;align-items:center;gap:12px}
+.brand-link img{
+  width:60px;height:60px;border-radius:50%;
+  border:1.5px solid var(--gl);
+  box-shadow:0 4px 14px rgba(154,111,34,.18);
+  transition:transform .25s ease;
+}
+.brand-link:hover img{transform:scale(1.04)}
+.nav-r{justify-self:end;display:flex;align-items:center;gap:10px}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:8px;
+  min-height:40px;padding:0 14px;
+  border:1px solid var(--line);border-radius:999px;
+  background:var(--ivory);color:var(--fg);
+  font:600 13.5px 'Jost',sans-serif;cursor:pointer;
+  transition:border-color .2s,background .2s,color .2s;
+}
+.icon-btn:hover{border-color:var(--gl);color:var(--gold);background:#fff}
+.bag-pill{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:22px;height:22px;padding:0 6px;border-radius:999px;
+  background:var(--gl);color:#fff;font-size:12px;font-weight:700;
+}
+.mob-menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:var(--r);min-height:40px;padding:0 12px;font:600 13px 'Jost',sans-serif;cursor:pointer;color:var(--fg)}
+
+/* Hero — White, Warm Ivory & Brushed Gold */
+.hero{
+  position:relative;
+  background:radial-gradient(circle at 82% 24%, rgba(201,162,75,.14), transparent 46%),
+             radial-gradient(circle at 10% 80%, rgba(94,110,70,.08), transparent 42%),
+             linear-gradient(180deg,#ffffff 0%,#faf7ee 100%);
+  border-bottom:1px solid var(--line);
+  overflow:hidden;
+}
+.hero-g{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  align-items:center;
+  gap:44px;
+  padding:44px 22px 54px;
+}
+.hero-t .lead{font-size:18.5px;color:var(--mu);max-width:46ch;margin:18px 0 26px}
+.hero-t h1{margin-top:12px}
+.hero-t h1 em{font-style:italic;color:var(--gold);font-weight:600}
+.hero-metrics{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+  margin-top:30px;padding-top:22px;border-top:1px solid var(--line);
+  max-width:520px;
+}
+.hero-metrics b{display:block;font:600 24px/1.1 'Cormorant Garamond',serif;color:var(--gold)}
+.hero-metrics span{font-size:13px;color:var(--mu)}
+.hero-stage{position:relative;max-width:460px;width:100%;margin-left:auto}
+.arch-frame{
+  position:relative;
+  aspect-ratio:4/5;
+  border-radius:999px 999px 14px 14px;
+  padding:10px;
+  background:linear-gradient(160deg,#dfc078,#c9a24b 45%,#f3ede0);
+  box-shadow:0 24px 55px rgba(28,27,24,.12);
+}
+.arch-inner{position:relative;width:100%;height:100%;border-radius:999px 999px 8px 8px;overflow:hidden;background:var(--cream)}
+.hsl{position:absolute;inset:0;display:block;opacity:0;visibility:hidden;transition:opacity .7s ease,visibility 0s .7s}
+.hsl.on{opacity:1;visibility:visible;transition:opacity .7s ease}
+.hsl img{width:100%;height:100%;object-fit:cover;transition:transform 6s ease}
+.hsl.on img{transform:scale(1.04)}
+.hc{
+  position:absolute;left:16px;right:16px;bottom:16px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(8px);
+  border:1px solid rgba(201,162,75,.45);
+  border-radius:8px;padding:12px 16px;
+}
+.hc strong{font:600 20px/1.1 'Cormorant Garamond',serif;display:block;color:var(--fg)}
+.hc small{font-size:13px;color:var(--mu)}
+.hc .price-tag{font:700 15px 'Jost',sans-serif;color:var(--gold);white-space:nowrap}
+.hd3{
+  position:absolute;right:20px;top:24px;z-index:3;
+  display:flex;gap:7px;background:rgba(255,255,255,.85);padding:6px 10px;border-radius:999px;border:1px solid var(--line);
+}
+.hd3 button{width:10px;height:10px;padding:0;border-radius:50%;border:1.5px solid var(--gold);background:transparent;cursor:pointer;transition:background .2s,transform .2s}
+.hd3 button.on{background:var(--gold);transform:scale(1.15)}
+
+/* Trust Strip */
+.pts{background:var(--ivory);border-bottom:1px solid var(--line)}
+.pts-g{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:14px;
+  padding:18px 22px;
+}
+.pt{display:flex;align-items:center;justify-content:center;gap:10px;font:500 13.5px 'Jost',sans-serif;color:var(--fg);text-align:center}
+.pt svg{width:18px;height:18px;flex:none;color:var(--gold)}
+
+/* Sections */
+.sec{padding:68px 0 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:26px;flex-wrap:wrap}
+.sh p{margin:6px 0 0;color:var(--mu);max-width:54ch}
+.link-u{font:600 14px 'Jost',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border-bottom:1.5px solid var(--gl);padding-bottom:2px}
+.link-u:hover{color:var(--ink);border-color:var(--ink)}
+
+/* Category Split Tiles */
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.tile{
+  position:relative;height:380px;overflow:hidden;border-radius:10px;
+  border:1px solid var(--line);display:flex;align-items:flex-end;
+  color:#fff;box-shadow:var(--shadow);
+}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+.tile:hover img{transform:scale(1.05)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,14,.05) 35%,rgba(20,18,14,.78) 100%)}
+.tile-c{position:relative;z-index:1;padding:26px 28px;width:100%;display:flex;align-items:flex-end;justify-content:space-between;gap:14px}
+.tile-c small{display:block;text-transform:uppercase;letter-spacing:.18em;font-size:11.5px;color:var(--gl-hi);margin-bottom:4px}
+.tile-c span{font:600 34px/1.05 'Cormorant Garamond',serif}
+.tile-c .arrow{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.55);display:grid;place-items:center;font-size:18px;flex:none;transition:background .2s,border-color .2s}
+.tile:hover .arrow{background:var(--gl);border-color:var(--gl)}
+
+/* Olfactory Families */
+.fam{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.fm{
+  background:var(--ivory);border:1px solid var(--line);border-radius:10px;
+  padding:18px 10px 16px;cursor:pointer;text-align:center;color:var(--fg);
+  transition:border-color .2s,transform .2s,box-shadow .2s,background .2s;
+}
+.fm:hover{border-color:var(--gl);background:#fff;transform:translateY(-3px);box-shadow:var(--shadow)}
+.fm img{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto 12px;border:2px solid var(--gl)}
+.fm strong{display:block;font:600 18px/1.1 'Cormorant Garamond',serif}
+.fm small{display:block;font-size:12px;color:var(--mu);margin-top:3px}
+
+/* Product Grid & Cards */
+.g4{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:26px 20px}
+.card{
+  display:flex;flex-direction:column;
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;
+  transition:border-color .22s,box-shadow .22s,transform .22s;
+}
+.card:hover{border-color:var(--gl);box-shadow:var(--shadow);transform:translateY(-3px)}
+.ph{position:relative;background:var(--ivory);overflow:hidden;border-radius:6px}
+.ph img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .45s ease}
+.card:hover .ph img{transform:scale(1.04)}
+.bd{
+  position:absolute;top:10px;left:10px;
+  background:rgba(255,255,255,.94);color:var(--gold);
+  border:1px solid rgba(201,162,75,.5);
+  font:700 11.5px/1 'Jost',sans-serif;letter-spacing:.08em;text-transform:uppercase;
+  padding:6px 9px;border-radius:4px;
+}
+.bd-r{
+  position:absolute;top:10px;right:10px;
+  background:var(--sage);color:#fff;
+  font:600 11px/1 'Jost',sans-serif;letter-spacing:.06em;text-transform:uppercase;
+  padding:6px 8px;border-radius:4px;
+}
+.card-body{padding:14px 4px 4px;display:flex;flex-direction:column;flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--mu);margin-bottom:4px}
+.rating-s{color:var(--gold);font-weight:600}
+.card h3{font-size:23px;margin:2px 0 4px}
+.card .notes-mini{font-size:13px;color:var(--mu);margin:0 0 10px;line-height:1.4}
+.pr{margin:0 0 12px;display:flex;align-items:baseline;gap:8px}
+.pr b{font-size:18px;color:var(--fg)}
+.pr s{color:var(--mu);font-size:14px}
+.pr .sv{font-size:12px;font-weight:700;color:var(--sage);margin-left:auto}
+.card .btn{margin-top:auto;width:100%}
+
+/* Scent Finder Interactive Box */
+.finder-band{
+  margin-top:72px;
+  background:linear-gradient(135deg,#faf7ee 0%,#ffffff 52%,#f4efe0 100%);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  padding:56px 0;
+}
+.finder-box{
+  background:#fff;border:1px solid var(--gl);border-radius:12px;
+  padding:32px;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;
+}
+.quiz-step{margin-bottom:18px}
+.quiz-step label.ql{display:block;font:600 13px 'Jost',sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}
+.q-pills{display:flex;flex-wrap:wrap;gap:8px}
+.qp{
+  padding:9px 15px;border-radius:999px;border:1px solid var(--line);
+  background:var(--ivory);color:var(--fg);font:500 13.5px 'Jost',sans-serif;cursor:pointer;
+  transition:all .18s;
+}
+.qp:hover{border-color:var(--gl)}
+.qp.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.finder-res{
+  background:var(--ivory);border:1px solid var(--line);border-radius:10px;padding:22px;
+}
+.match-card{
+  display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px;margin-top:12px;
+}
+.match-card img{width:84px;height:102px;object-fit:cover;border-radius:6px}
+
+/* Layering & Gift Combos */
+.combo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.combo-card{
+  background:var(--ivory);border:1px solid var(--line);border-radius:12px;padding:22px;
+  display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s;
+}
+.combo-card:hover{border-color:var(--gl);box-shadow:var(--shadow)}
+.combo-th{display:flex;align-items:center;margin-bottom:16px}
+.combo-th img{width:76px;height:76px;border-radius:50%;object-fit:cover;border:2.5px solid #fff;box-shadow:0 0 0 1.5px var(--gl);background:#fff}
+.combo-th img+img{margin-left:-16px}
+.combo-tag{display:inline-block;align-self:flex-start;background:var(--sage-soft);color:var(--sage);border:1px solid rgba(94,110,70,.25);font:600 11.5px 'Jost',sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.combo-card p{font-size:14.5px;color:var(--mu);margin:8px 0 16px}
+.combo-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;border-top:1px solid var(--line)}
+
+/* Reels / Watch & Shop */
+.rr{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.rr::-webkit-scrollbar{height:6px}.rr::-webkit-scrollbar-thumb{background:var(--line);border-radius:3px}
+.rt{
+  flex:0 0 220px;aspect-ratio:9/16;position:relative;border:1px solid var(--line);border-radius:10px;
+  padding:0;background:var(--ivory);cursor:pointer;scroll-snap-align:start;color:#fff;text-align:left;overflow:hidden;
+}
+.rt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.rt:hover img{transform:scale(1.05)}
+.rt::after{content:"";position:absolute;left:0;right:0;bottom:0;height:52%;background:linear-gradient(transparent,rgba(18,16,13,.84))}
+.rt .pl{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--gold);display:flex;align-items:center;justify-content:center;z-index:1;font-size:12px;border:1px solid var(--gl)}
+.rt .mt{position:absolute;left:14px;right:14px;bottom:14px;z-index:1;font-size:13.5px;line-height:1.35}
+.rt .mt b{display:block;font-size:15px;margin-bottom:2px}
+
+/* Craftsmanship & Provenance + Reviews */
+.craft-g{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.craft-c{background:var(--ivory);border:1px solid var(--line);border-radius:10px;padding:24px;border-top:3px solid var(--gl)}
+.craft-c h3{margin:8px 0 8px}
+.craft-c p{margin:0;color:var(--mu);font-size:15px}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rv-card{
+  background:#fff;border:1px solid var(--line);border-left:3px solid var(--gl);
+  border-radius:8px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;
+}
+.rv-card blockquote{margin:10px 0 16px;font:500 17px/1.5 'Cormorant Garamond',serif;font-style:italic;color:var(--fg)}
+.rv-auth{font-size:13px;color:var(--mu);display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:10px}
+.rv-auth b{color:var(--fg)}
+
+/* Instagram Strip & Newsletter */
+.igg{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.igg a{overflow:hidden;border-radius:8px;border:1px solid var(--line);aspect-ratio:1;display:block}
+.igg img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.igg a:hover img{transform:scale(1.06)}
+.news{
+  margin-top:68px;
+  background:linear-gradient(180deg,var(--ivory),#f4efe0);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  text-align:center;padding:56px 20px;
+}
+.news form{margin:20px auto 8px;max-width:480px}
+
+/* Shop, Product Detail, Cart, Checkout */
+.pg{padding:36px 22px 0}
+.crumb{font-size:13.5px;color:var(--mu);margin:0 0 18px}
+.crumb a:hover{color:var(--gold)}
+.bar{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;margin:18px 0 28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:40px;padding:0 18px;border:1px solid var(--line);background:var(--ivory);color:var(--fg);font:600 13.5px 'Jost',sans-serif;cursor:pointer;border-radius:999px;transition:all .18s}
+.chip:hover{border-color:var(--gl)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+select,input,textarea{font:15.5px 'Jost',sans-serif;min-height:46px;padding:0 14px;border:1.5px solid var(--line);background:#fff;color:var(--fg);border-radius:var(--r);width:100%}
+textarea{padding:12px 14px;min-height:110px}
+select{width:auto}
+
+/* Product Detail Page */
+.pd{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:start}
+.pd-media{position:sticky;top:96px}
+.pd-media .ph{border:1px solid var(--line);border-radius:10px}
+.pd-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pd-pill{font-size:12.5px;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--ivory);border:1px solid var(--line);color:var(--fg)}
+.pp{font-size:28px;margin:12px 0;display:flex;align-items:baseline;gap:10px}
+.pp s{font-size:18px;color:var(--mu)}
+.off{font-size:14px;color:var(--sage);font-weight:700;background:var(--sage-soft);padding:3px 10px;border-radius:999px}
+.pyramid{
+  background:var(--ivory);border:1px solid var(--line);border-radius:10px;padding:18px;margin:20px 0;
+}
+.pyr-title{font:600 12px 'Jost',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.pyr-row{display:grid;grid-template-columns:100px 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:14.5px}
+.pyr-row:first-of-type{border-top:0;padding-top:0}
+.pyr-row b{color:var(--fg);font-weight:600}
+.perf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.perf-box{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.perf-box small{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu)}
+.perf-box b{font-size:14px;color:var(--fg)}
+.meter{height:4px;background:var(--cream);border-radius:2px;margin-top:6px;overflow:hidden}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--gl),var(--gold))}
+.pair-box{
+  display:flex;align-items:center;gap:14px;
+  background:linear-gradient(135deg,#faf7ee,#fff);
+  border:1px solid var(--gl);border-radius:10px;padding:14px;margin:20px 0;
+}
+.pair-box img{width:64px;height:78px;object-fit:cover;border-radius:6px}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:var(--r);background:#fff}
+.qty button{width:42px;height:44px;border:0;background:transparent;color:var(--fg);font-size:19px;cursor:pointer}
+.qty span{min-width:30px;text-align:center;font-weight:700}
+details{border-top:1px solid var(--line);padding:14px 0}
+details summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0;color:var(--mu);font-size:15px}
+
+/* Cart, Checkout, About, Contact */
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.line{display:grid;grid-template-columns:90px 1fr auto auto;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.line img{width:90px;height:112px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+.x{background:none;border:0;color:var(--gold);font-weight:600;cursor:pointer;min-height:40px;padding:0}
+.two{display:flex;flex-wrap:wrap;gap:42px;align-items:flex-start}
+.two>.m{flex:1 1 440px}
+.two>aside{flex:0 1 390px;width:100%;background:var(--ivory);border:1px solid var(--line);border-radius:10px;padding:24px}
+.sm{display:flex;justify-content:space-between;padding:6px 0;font-size:15px}
+.sm.t{border-top:1px solid var(--line);margin-top:8px;padding-top:12px;font-size:20px;font-weight:700}
+.fld{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:14px}
+label.f{display:block;font-weight:600;font-size:14px}
+label.f input,label.f textarea{margin-top:6px;font-weight:400}
+.pay{display:flex;gap:12px;align-items:center;min-height:48px;border:1.5px solid var(--line);border-radius:var(--r);padding:0 14px;margin-bottom:10px;font-weight:600;background:#fff;cursor:pointer}
+.pay input{width:auto;min-height:0}
+.story{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.story img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 12px 12px;border:3px solid var(--gl)}
+
+/* Footer & Floating Elements */
+footer{
+  margin-top:84px;
+  background:var(--ivory);
+  border-top:2px solid var(--gl);
+  color:var(--fg);
+  padding:52px 0 32px;
+}
+.ft-g{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px}
+footer h4{font-size:19px;margin-bottom:12px;color:var(--gold)}
+footer a{display:block;min-height:30px;color:var(--mu);font-size:14.5px}
+footer a:hover{color:var(--gold)}
+footer p{margin:0 0 8px;color:var(--mu);font-size:14.5px}
+.ft-bot{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:var(--mu)}
+.wa{
+  position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;
+  background:linear-gradient(135deg,#c9a24b,#a97e2b);color:#fff;font-weight:600;font-size:14px;
+  padding:12px 20px;min-height:46px;border-radius:999px;display:flex;align-items:center;gap:8px;
+  box-shadow:var(--shadow-gold);border:1px solid rgba(255,255,255,.35);
+}
+.wa:hover{transform:translateY(-2px)}
+#toast{
+  position:fixed;left:50%;bottom:calc(82px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);
+  background:var(--ink);color:#fff;border:1px solid var(--gl);border-radius:999px;
+  padding:11px 22px;font:500 14px 'Jost',sans-serif;z-index:95;opacity:0;pointer-events:none;transition:opacity .2s;
+}
+#toast.on{opacity:1}
+
+/* Bag Drawer & Reels Modal */
+.dr{position:fixed;inset:0;z-index:70;display:flex;justify-content:flex-end;background:rgba(20,18,14,.5);backdrop-filter:blur(3px)}
+.dr[hidden],.ov[hidden]{display:none}
+.dp{width:min(430px,100%);height:100%;background:#fff;color:var(--fg);display:flex;flex-direction:column;padding:22px;overflow:auto;border-left:2px solid var(--gl)}
+.dpb{display:flex;flex-direction:column;flex:1}
+.dl{display:grid;grid-template-columns:72px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.dl img{width:72px;height:90px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+.ship-bar{background:var(--ivory);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:12px 0;font-size:13.5px}
+.ship-prog{height:5px;background:var(--cream);border-radius:999px;margin-top:6px;overflow:hidden}
+.ship-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--gl),var(--sage))}
+
+.ov{position:fixed;inset:0;background:rgba(12,11,9,.85);z-index:80;display:flex;align-items:center;justify-content:center;padding:12px;overflow:auto}
+.rb{width:min(410px,100%);margin:auto}
+.rv9{position:relative;height:min(86vh,760px);aspect-ratio:9/16;margin:0 auto;max-width:100%;overflow:hidden;background:#000;border-radius:14px;border:1.5px solid rgba(201,162,75,.5)}
+.rv9 .cv,.rv9 video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rv9::after{content:"";position:absolute;inset:auto 0 0 0;height:56%;background:linear-gradient(transparent,rgba(0,0,0,.84));z-index:2;pointer-events:none}
+.pb{position:absolute;top:10px;left:10px;right:10px;height:3px;background:rgba(255,255,255,.35);z-index:3}.pb i{display:block;height:100%;background:#fff;width:0;animation:pg 8s linear forwards}@keyframes pg{to{width:100%}}
+.rtop{position:absolute;top:18px;left:10px;right:10px;z-index:3;display:flex;align-items:center;gap:8px;color:#fff;font-size:14px}
+.rtop img{width:34px;height:34px;border-radius:50%;border:1px solid var(--gl)}
+.rtop button{width:40px;height:40px;border:0;background:rgba(0,0,0,.5);color:#fff;font-size:24px;cursor:pointer;border-radius:50%}
+.fw{margin-left:auto;border:1px solid #fff;color:#fff;padding:0 12px;font-weight:600;font-size:13px;border-radius:6px;min-height:32px;display:inline-flex;align-items:center}
+.cb{position:relative;font-size:12px!important;width:auto!important;padding:0 10px!important}
+.cb span{position:absolute;top:-2px;right:-2px;min-width:17px;height:17px;border-radius:9px;background:var(--gl);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.note{position:absolute;top:72px;left:12px;right:12px;z-index:3;background:rgba(0,0,0,.58);color:#fff;padding:6px 10px;border-radius:6px;font-size:12.5px}
+.ar{position:absolute;top:50%;z-index:3;width:40px;height:40px;margin-top:-20px;border:0;border-radius:50%;background:rgba(0,0,0,.5);color:#fff;font-size:24px;cursor:pointer}.ar.l{left:8px}.ar.r{right:8px}
+.rail{position:absolute;right:6px;bottom:128px;z-index:3;display:flex;flex-direction:column;gap:6px;align-items:center}
+.rail button,.rail a{display:flex;flex-direction:column;align-items:center;justify-content:center;width:60px;min-height:52px;background:none;border:0;color:#fff;font:600 12px 'Jost',sans-serif;cursor:pointer;text-shadow:0 1px 4px rgba(0,0,0,.8)}
+.rail i{font-style:normal;font-size:26px;line-height:1}.rail .lk[aria-pressed="true"] i{color:#ff4d6d}
+.cap{position:absolute;left:12px;right:74px;bottom:104px;z-index:3;color:#fff;font-size:14px;line-height:1.4;text-shadow:0 1px 4px rgba(0,0,0,.8)}
+.tag{position:absolute;left:10px;right:10px;bottom:10px;z-index:3;background:#fff;color:#111;border-radius:10px;padding:8px;display:flex;align-items:center;gap:10px}
+.tag img{width:50px;height:62px;object-fit:cover;border-radius:6px}.tag div{flex:1;font-size:14px;line-height:1.3}.tag s{color:#777}
+.tag .btn{min-height:40px;padding:0 12px;font-size:12px}
+
+@media (max-width:960px){
+  .hero-g,.finder-box,.pd,.story{grid-template-columns:1fr}
+  .hero-stage{margin:0 auto}
+  .fam{grid-template-columns:repeat(3,1fr)}
+  .combo-grid,.craft-g,.rv{grid-template-columns:1fr}
+  .ft-g{grid-template-columns:1fr 1fr}
+  .pts-g{grid-template-columns:repeat(2,1fr)}
+  .pd-media{position:static}
+}
+@media (max-width:680px){
+  .nav{grid-template-columns:auto 1fr auto}
+  .nav nav{display:none}
+  .nav nav.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#fff;padding:14px 22px;border-bottom:1px solid var(--line);gap:8px;align-items:flex-start}
+  .mob-menu-btn{display:inline-flex;align-items:center}
+  .tiles{grid-template-columns:1fr}
+  .tile{height:300px}
+  .fam{grid-template-columns:repeat(2,1fr)}
+  .igg{grid-template-columns:repeat(3,1fr)}
+  .ft-g{grid-template-columns:1fr}
+  .line{grid-template-columns:70px 1fr}
+  .line img{width:70px;height:90px}
+  .hero-metrics{grid-template-columns:repeat(3,1fr);gap:8px}
+}
+@media (prefers-reduced-motion:reduce){#toast,.pb i,.hsl img{transition:none;animation:none}}
+</style>
+</head>
+<body>
+<div class="promo">Complimentary Pan-India shipping above <b>Rs 999</b> &bull; Cash on Delivery available &bull; Free 2ml scent sample on orders above <b>Rs 1,499</b></div>
+
+<header class="hd">
+  <div class="nav">
+    <div>
+      <button class="mob-menu-btn" id="mbtn" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav id="mnav" aria-label="Main">
+        <a class="l" href="#shop">Shop</a>
+        <a class="l" href="#home" data-scroll="combos">Combos</a>
+        <a class="l" href="#home" data-scroll="finder">Scent Finder</a>
+        <a class="l" href="#about">Our Story</a>
+        <a class="l" href="#contact">Contact</a>
+      </nav>
+    </div>
+    <a class="brand-link" href="#home" aria-label="Meè & U home">
+      <img id="lg" alt="Meè & U Perfume and Attar logo">
+    </a>
+    <div class="nav-r">
+      <button class="icon-btn" data-drawer aria-label="Open shopping bag">
+        <span>Bag</span>
+        <span class="bag-pill" id="cc">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="app" tabindex="-1" style="outline:0"></main>
+
+<footer>
+  <div class="w">
+    <div class="ft-g">
+      <div>
+        <span class="eyebrow left" style="margin-bottom:10px">Meè &amp; U Atelier</span>
+        <h3>Meè &amp; U</h3>
+        <p style="margin-top:8px">Fine French-inspired Eau de Parfums (22% oil concentration) and 100% alcohol-free concentrated attars crafted for the Indian climate.</p>
+      </div>
+      <div>
+        <h4>Collections</h4>
+        <a href="#shop" data-cat="all">All Fragrances</a>
+        <a href="#shop" data-cat="spray">Perfume Sprays (30ml EDP)</a>
+        <a href="#shop" data-cat="attar">Pure Attar Roll-Ons (6ml)</a>
+        <a href="#home" data-scroll="combos">Layering Duos &amp; Sets</a>
+      </div>
+      <div>
+        <h4>Maison</h4>
+        <a href="#about">Our Story &amp; Craft</a>
+        <a href="#home" data-scroll="finder">Interactive Scent Finder</a>
+        <a href="#contact">Contact &amp; Gifting Concierge</a>
+        <a href="#policies">Shipping, Returns &amp; Privacy</a>
+      </div>
+      <div>
+        <h4>Concierge</h4>
+        <p>WhatsApp: +91 98204 51120</p>
+        <p>Email: hello@meeuperfumes.in</p>
+        <p>Instagram: @meeu.perfumes</p>
+        <p>Mumbai &bull; Kannauj</p>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <span>&copy; 2026 Meè &amp; U Perfume and Attar. Interactive Client Demo.</span>
+      <span>IFRA-Compliant Oils &bull; Cruelty-Free &bull; Small-Batch Macerated</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" id="wa" href="#contact" aria-label="Chat on WhatsApp">
+  <span>Concierge on WhatsApp</span>
+</a>
+
+<div class="dr" id="dr" hidden>
+  <div class="dp" role="dialog" aria-modal="true" aria-label="Your shopping bag">
+    <div class="row" style="justify-content:space-between;padding-bottom:12px;border-bottom:1px solid var(--line)">
+      <h3 style="font-size:26px">Your Bag</h3>
+      <button class="x" data-dclose aria-label="Close bag" style="font-size:30px;line-height:1">&times;</button>
+    </div>
+    <div class="dpb" id="dpb"></div>
+  </div>
+</div>
+
+<div class="ov" id="rl" hidden>
+  <div class="rb" id="rlb" role="dialog" aria-modal="true" aria-label="Fragrance video preview"></div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const IMG={
+  "amber-roast":"images/amber-roast.jpg",
+  "aqua-sultan":"images/aqua-sultan.jpg",
+  "arctic-pulse":"images/arctic-pulse.jpg",
+  "blue-mist-attar":"images/blue-mist-attar.jpg",
+  "blue-mist":"images/blue-mist.jpg",
+  "crown-elixir":"images/crown-elixir.jpg",
+  "good-lady":"images/good-lady.jpg",
+  "marine-breeze":"images/marine-breeze.jpg",
+  "million-dreams":"images/million-dreams.jpg",
+  "royal-shaikh":"images/royal-shaikh.jpg",
+  "savage-peak":"images/savage-peak.jpg",
+  "white-crest":"images/white-crest.jpg",
+  "logo":"images/logo.png"
+};
+
+const P=[
+  {
+    id:'blue-mist',n:'Blue Mist',t:'spray',f:'Fresh',p:899,o:1499,
+    badge:'Bestseller',conc:'22% EDP Oil · 30ml',
+    rate:'4.9',rev:148,long:'8–10 hrs',longPct:82,sillage:'Moderate–Strong',occ:'Daily & Office',
+    d:'Crisp Sicilian lemon and blood orange crash over cool sea mist and clean white cedar — effortless freshness built for humid Indian afternoons.',
+    top:'Sicilian Lemon, Blood Orange, Ocean Mist',
+    heart:'Blue Cypress, Wild Lavender, Sea Salt',
+    base:'White Cedarwood, Crisp Amber, Clean Musk',
+    pair:'blue-mist-attar',
+    pairNote:'Layer over Blue Mist Attar on pulse points to lock in citrus sparkle for 12+ hours.'
+  },
+  {
+    id:'crown-elixir',n:'Crown Elixir',t:'spray',f:'Woody',p:999,o:1599,
+    badge:'Signature',conc:'24% EDP Oil · 30ml',
+    rate:'4.9',rev:116,long:'10–12 hrs',longPct:92,sillage:'Strong',occ:'Boardroom & Evening',
+    d:'Sun-ripened roasted pineapple meets smoky birch wood and golden ambergris. A commanding, regal trail inspired by classic European niche blends.',
+    top:'Roasted Pineapple, Bergamot, Blackcurrant',
+    heart:'Smoky Birch Wood, Jasmine, Spiced Resin',
+    base:'Oakmoss, Golden Ambergris, Patchouli',
+    pair:'royal-shaikh',
+    pairNote:'Dab Royal Shaikh Attar underneath to amplify the smoky oud-wood signature.'
+  },
+  {
+    id:'marine-breeze',n:'Marine Breeze',t:'spray',f:'Fresh',p:899,o:1499,
+    badge:'Daywear',conc:'20% EDP Oil · 30ml',
+    rate:'4.8',rev:94,long:'7–9 hrs',longPct:76,sillage:'Moderate',occ:'Brunch & Travel',
+    d:'Sunlit coastal waves, crushed mandarin zest, and airy sage drifting over sun-bleached driftwood. Clean, breezy, and effortlessly wearable.',
+    top:'Sea Salt, Crisp Mandarin, Bergamot',
+    heart:'Coastal Sage, Neroli Blossom',
+    base:'Sunlit Driftwood, Sheer Mineral Amber',
+    pair:'aqua-sultan',
+    pairNote:'Pair with Aqua Sultan Attar for an extra burst of sparkling coastal lime.'
+  },
+  {
+    id:'million-dreams',n:'Million Dreams',t:'spray',f:'Amber',p:1099,o:1799,
+    badge:'Date Night',conc:'25% Extrait · 30ml',
+    rate:'4.9',rev:182,long:'10–14 hrs',longPct:95,sillage:'Heavy',occ:'Evenings & Celebrations',
+    d:'Glowing molten amber, Ceylon cinnamon bark, and spiced blood mandarin resting on velvety tonka bean. Rich, magnetic, and unforgettable after dusk.',
+    top:'Ceylon Cinnamon, Blood Mandarin, Cardamom',
+    heart:'Spiced Rose, Nutmeg, Warm Labdanum',
+    base:'Molten Amber, Roasted Tonka, Suede',
+    pair:'amber-roast',
+    pairNote:'Stack over Amber Roast Attar for an irresistible coffee-amber evening trail.'
+  },
+  {
+    id:'good-lady',n:'Good Lady',t:'spray',f:'Floral',p:999,o:1599,
+    badge:'Top Rated',conc:'22% EDP Oil · 30ml',
+    rate:'4.9',rev:164,long:'8–10 hrs',longPct:84,sillage:'Moderate',occ:'Office to Dinner',
+    d:'Delicate sakura blossom and dewy pink petals wrapped in warm Madagascar vanilla pods and creamy sandalwood. Soft, luminous, and timelessly feminine.',
+    top:'Sakura Blossom, Pink Pear, Bergamot',
+    heart:'Madurai Jasmine, Damask Rose Petals',
+    base:'Madagascar Vanilla Bean, Mysore Sandalwood',
+    pair:'white-crest',
+    pairNote:'Layer with White Crest Attar on wrists for a lush, dewy white-floral aura.'
+  },
+  {
+    id:'savage-peak',n:'Savage Peak',t:'spray',f:'Aromatic',p:949,o:1599,
+    badge:'Gym & Dusk',conc:'22% EDP Oil · 30ml',
+    rate:'4.8',rev:131,long:'8–11 hrs',longPct:86,sillage:'Strong',occ:'Active & Night Out',
+    d:'Wild mountain lavender and crushed black pepper over dark volcanic stone and ambroxan. Raw, magnetic, and built to endure heat and movement.',
+    top:'Calabrian Bergamot, Crushed Black Pepper',
+    heart:'Wild Mountain Lavender, Geranium Leaf',
+    base:'Ambroxan, Vetiver (Khus), Cedarwood',
+    pair:'arctic-pulse',
+    pairNote:'Combine with Arctic Pulse Attar for crisp glacial freshness before a workout.'
+  },
+  {
+    id:'white-crest',n:'White Crest',t:'attar',f:'Floral',p:449,o:749,
+    badge:'Alcohol-Free',conc:'100% Pure Attar · 6ml',
+    rate:'4.9',rev:87,long:'10–12 hrs',longPct:90,sillage:'Intimate–Moderate',occ:'Daily & Festive',
+    d:'Freshly picked white jasmine, dewy gardenia, and morning tuberose steeped in a silky skin-safe botanical oil base. Pure floral serenity.',
+    top:'Dewy Jasmine Sambac, Neroli Bud',
+    heart:'White Gardenia, Rajnigandha (Tuberose)',
+    base:'Soft White Musk, Sandalwood Heart',
+    pair:'good-lady',
+    pairNote:'Ideal base coat beneath Good Lady EDP for all-day floral radiance.'
+  },
+  {
+    id:'royal-shaikh',n:'Royal Shaikh',t:'attar',f:'Oud',p:499,o:799,
+    badge:'Heritage Oud',conc:'100% Pure Attar · 6ml',
+    rate:'5.0',rev:205,long:'12–16 hrs',longPct:98,sillage:'Strong',occ:'Weddings & Festive',
+    d:'Aged Assam oud chips, Kashmiri saffron, and star anise macerated in the classic Kannauj tradition. Deep, smoky, and regal from the very first roll.',
+    top:'Star Anise, Kashmiri Saffron, Nutmeg',
+    heart:'Aged Assam Oud, Damask Rose',
+    base:'Incense Smoke, Labdanum, Dark Agarwood',
+    pair:'crown-elixir',
+    pairNote:'The classic royal layering base under Crown Elixir or Million Dreams.'
+  },
+  {
+    id:'aqua-sultan',n:'Aqua Sultan',t:'attar',f:'Fresh',p:449,o:749,
+    badge:'Alcohol-Free',conc:'100% Pure Attar · 6ml',
+    rate:'4.8',rev:73,long:'8–10 hrs',longPct:82,sillage:'Moderate',occ:'Summer & Daily',
+    d:'Freshly sliced green lime, sparkling sea spray, and crushed mint leaves in a cooling oil roll-on. Zero alcohol sting, maximum summer refreshment.',
+    top:'Pressed Green Lime, Sparkling Sea Spray',
+    heart:'Kannauj Mint, Aquatic Lotus',
+    base:'Earth Vetiver, Clean Driftwood Musk',
+    pair:'marine-breeze',
+    pairNote:'Wear underneath Marine Breeze spray for an elevated aquatic signature.'
+  },
+  {
+    id:'amber-roast',n:'Amber Roast',t:'attar',f:'Amber',p:499,o:799,
+    badge:'Gourmand Hit',conc:'100% Pure Attar · 6ml',
+    rate:'4.9',rev:119,long:'12–14 hrs',longPct:94,sillage:'Moderate–Strong',occ:'Evening & Winter',
+    d:'Dark roasted Arabica coffee beans and spiced cardamom melted into glowing golden amber resin. Warm, velvety, and deeply addictive.',
+    top:'Roasted Coffee Bean, Green Cardamom',
+    heart:'Spiced Caramel, Clove Bud',
+    base:'Glowing Amber Resin, Benzoin, Vanilla',
+    pair:'million-dreams',
+    pairNote:'Amplifies the warm spice of Million Dreams EDP for colder evenings.'
+  },
+  {
+    id:'blue-mist-attar',n:'Blue Mist Attar',t:'attar',f:'Fresh',p:449,o:749,
+    badge:'Pocket Icon',conc:'100% Pure Attar · 6ml',
+    rate:'4.8',rev:92,long:'9–11 hrs',longPct:85,sillage:'Moderate',occ:'Travel & Prayer',
+    d:'Our bestselling Blue Mist citrus-pine profile distilled into a travel-ready 6ml gold-cap roll-on. Bright orange peel over crisp cedarwood.',
+    top:'Zesty Orange, Lemon Peel, Pine Needle',
+    heart:'Aromatic Cedar, Juniper Berry',
+    base:'Crisp Amberwood, White Musk',
+    pair:'blue-mist',
+    pairNote:'Touch up pulse points on the go or pair with Blue Mist 30ml spray.'
+  },
+  {
+    id:'arctic-pulse',n:'Arctic Pulse',t:'attar',f:'Fresh',p:449,o:749,
+    badge:'Cooling Oil',conc:'100% Pure Attar · 6ml',
+    rate:'4.7',rev:68,long:'8–10 hrs',longPct:80,sillage:'Moderate',occ:'Sport & Summer',
+    d:'Frosted mountain mint, glacial ozonic air, and crisp eucalyptus over silver cedar. Instantly revitalizing even in peak summer heat.',
+    top:'Frosted Mint, Icy Eucalyptus',
+    heart:'Glacial Ozonic Accord, Silver Sage',
+    base:'Cool Cedarwood, Sheer Musk',
+    pair:'savage-peak',
+    pairNote:'Layer with Savage Peak EDP for crisp aromatic longevity.'
+  }
+];
+
+const COMBOS=[
+  {
+    id:'royal-duo',
+    tag:'Signature Layering Duo · Save Rs 300',
+    title:'The Royal Evening Pairing',
+    desc:'Roll Royal Shaikh pure oud attar onto your wrists, then mist Million Dreams EDP over clothing for a 14-hour celebration trail.',
+    items:['royal-shaikh','million-dreams'],
+    price:1298,old:2598
+  },
+  {
+    id:'fresh-duo',
+    tag:'All-Day Fresh Kit · Save Rs 250',
+    title:'Blue Mist Spray + Attar Set',
+    desc:'Keep the 30ml Blue Mist EDP on your dresser and slip the 6ml alcohol-free Blue Mist Attar into your pocket or gym bag.',
+    items:['blue-mist','blue-mist-attar'],
+    price:1098,old:2248
+  },
+  {
+    id:'attar-trio',
+    tag:'Discovery Coffret · Save Rs 300',
+    title:'The Heritage Attar Trio',
+    desc:'Three iconic 6ml alcohol-free roll-ons — White Crest (Floral), Royal Shaikh (Oud), and Amber Roast (Gourmand Amber).',
+    items:['white-crest','royal-shaikh','amber-roast'],
+    price:1147,old:2347
+  }
+];
+
+const TL={spray:'Perfume Spray · 30ml EDP',attar:'Pure Attar · 6ml Roll-On'};
+const FREE=999,SHIP=60,WA='919820451120';
+const IG='https://www.instagram.com/';
+const R=n=>'Rs '+n.toLocaleString('en-IN');
+const by=id=>P.find(p=>p.id===id);
+const itemBy=id=>{
+  const p=by(id);if(p)return {...p,img:IMG[p.id],sub:p.conc,href:`#product-${p.id}`};
+  const c=COMBOS.find(x=>x.id===id);
+  if(c)return {id:c.id,n:c.title,p:c.price,o:c.old,img:IMG[c.items[0]],sub:c.items.map(x=>by(x).n).join(' + '),href:'#home'};
+  return null;
+};
+const track=(e,d)=>{try{window.fbq&&fbq('track',e,d)}catch(x){}};
+
+let cart={},qv=1,last=null,flt={t:'all',s:'f',f:''};
+let quiz={fmt:'all',mood:'Fresh',occ:'daily'};
+try{cart=JSON.parse(localStorage.getItem('meu_cart')||'{}')}catch(e){}
+
+const cnt=()=>Object.values(cart).reduce((a,b)=>a+b,0);
+const sub=()=>Object.entries(cart).reduce((s,[i,q])=>{const it=itemBy(i);return s+(it?q*it.p:0)},0);
+const ship=()=>sub()===0||sub()>=FREE?0:SHIP;
+const off=p=>Math.round((1-p.p/p.o)*100);
+const alt=p=>p.n+' '+(p.t==='spray'?'30ml perfume spray':'6ml pure attar roll-on');
+
+function upd(){
+  document.querySelectorAll('#cc,.cc2').forEach(e=>e.textContent=cnt());
+  renderDrawer();
+}
+function save(){
+  try{localStorage.setItem('meu_cart',JSON.stringify(cart))}catch(e){}
+  upd();
+}
+
+const card=p=>`
+<article class="card">
+  <a href="#product-${p.id}">
+    <div class="ph">
+      <img src="${IMG[p.id]}" alt="${alt(p)}" loading="lazy">
+      <span class="bd">${p.badge}</span>
+      <span class="bd-r">${off(p)}% Off</span>
+    </div>
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span>${p.conc}</span>
+      <span class="rating-s">&#9733; ${p.rate} (${p.rev})</span>
+    </div>
+    <a href="#product-${p.id}"><h3>${p.n}</h3></a>
+    <p class="notes-mini">${p.f} &bull; ${p.top.split(',').slice(0,2).join(', ')}</p>
+    <p class="pr"><b>${R(p.p)}</b><s>${R(p.o)}</s><span class="sv">${p.long}</span></p>
+    <button class="btn sm-b" data-add="${p.id}">Add to bag</button>
+  </div>
+</article>`;
+
+const fam=[
+  ['Fresh','blue-mist','Citrus & Aquatic'],
+  ['Woody','crown-elixir','Birch & Oakmoss'],
+  ['Floral','good-lady','Sakura & Jasmine'],
+  ['Amber','million-dreams','Spice & Resin'],
+  ['Oud','royal-shaikh','Assam Agarwood'],
+  ['Aromatic','savage-peak','Lavender & Pepper']
+];
+
+const RL=[
+  {t:'6-Hour Gym & Heat Test',c:'Two sprays of Savage Peak before leg day — crisp lavender and ambroxan still projecting cleanly.',cov:'savage-peak',pid:'savage-peak'},
+  {t:'Blind Smell Test: Guess the Price',c:'We asked shoppers in Bandra to guess Crown Elixir’s price. Most guessed Rs 4,500+.',cov:'crown-elixir',pid:'crown-elixir'},
+  {t:'How to Layer Attar + EDP',c:'Roll Royal Shaikh on wrists, mist Million Dreams on your collar for a 14-hour trail.',cov:'royal-shaikh',pid:'royal-shaikh'},
+  {t:'Aqua Sultan in Peak Summer',c:'Zero alcohol sting, pure lime sparkle and sea spray in a pocket gold-cap roll-on.',cov:'aqua-sultan',pid:'aqua-sultan'},
+  {t:'Coffee & Amber Evenings',c:'Amber Roast blends dark roasted Arabica beans with glowing resinous amber.',cov:'amber-roast',pid:'amber-roast'},
+  {t:'Office-to-Dinner Floral',c:'Good Lady pairs delicate sakura blossom with warm Madagascar vanilla bean.',cov:'good-lady',pid:'good-lady'}
+].map(r=>({...r,video:'',ig:IG}));
+
+const HS=[
+  ['million-dreams','25% Extrait · Molten Amber & Spice'],
+  ['blue-mist','22% EDP · Crisp Lemon & Sea Mist'],
+  ['royal-shaikh','100% Pure Attar · Aged Assam Oud'],
+  ['good-lady','22% EDP · Sakura & Madagascar Vanilla']
+];
+
+const REVIEWS=[
+  {q:'"Crown Elixir genuinely performs like a luxury European niche bottle on my skin for 10 hours. The pineapple-birch dry-down gets compliments every single day at work."',n:'Rohan Kulkarni',c:'Mumbai',p:'Crown Elixir EDP'},
+  {q:'"I layered Royal Shaikh attar with Million Dreams for my brother’s sangeet and could still smell the warm saffron and amber on my sherwani the next morning."',n:'Zayd Merchant',c:'Hyderabad',p:'Royal Evening Duo'},
+  {q:'"Good Lady and White Crest are my daily staples now. So gentle, zero harsh alcohol blast, and the cream-and-gold packaging feels ready for gifting."',n:'Ananya Deshmukh',c:'Pune',p:'Good Lady & White Crest'}
+];
+
+function getQuizMatches(){
+  const pool=P.filter(p=>quiz.fmt==='all'||p.t===quiz.fmt);
+  const scored=pool.map(p=>{
+    let s=0;
+    if(quiz.mood==='Fresh'&&(p.f==='Fresh'||p.f==='Aromatic'))s+=5;
+    if(quiz.mood==='Warm'&&(p.f==='Amber'||p.f==='Oud'))s+=5;
+    if(quiz.mood==='Floral'&&p.f==='Floral')s+=5;
+    if(quiz.mood==='Woody'&&(p.f==='Woody'||p.f==='Aromatic'||p.f==='Oud'))s+=5;
+    if(quiz.occ==='daily'&&p.occ.match(/Daily|Office|Travel|Brunch/i))s+=3;
+    if(quiz.occ==='night'&&p.occ.match(/Evening|Night|Celebrations|Winter/i))s+=3;
+    if(quiz.occ==='festive'&&p.occ.match(/Festive|Weddings|Celebrations/i))s+=3;
+    s+=parseFloat(p.rate);
+    return {p,s};
+  }).sort((a,b)=>b.s-a.s);
+  return scored.slice(0,2).map(x=>x.p);
+}
+
+const renderFinder=()=>{
+  const ms=getQuizMatches();
+  return `
+  <div class="finder-box">
+    <div>
+      <span class="eyebrow left">Bespoke Consultation</span>
+      <h2 style="margin-top:10px">Find your signature scent</h2>
+      <p class="mu" style="margin:8px 0 22px">Answer three quick cues — just like an in-boutique fragrance consultation — to discover your ideal Meè &amp; U pairing.</p>
+      <div class="quiz-step">
+        <label class="ql">1. Preferred Format</label>
+        <div class="q-pills">
+          ${[['all','Open to Both'],['spray','30ml Perfume Spray'],['attar','6ml Pure Attar']].map(([k,v])=>`<button class="qp${quiz.fmt===k?' on':''}" data-qfmt="${k}">${v}</button>`).join('')}
+        </div>
+      </div>
+      <div class="quiz-step">
+        <label class="ql">2. Scent Mood</label>
+        <div class="q-pills">
+          ${[['Fresh','Fresh & Aquatic'],['Floral','Soft & Floral'],['Woody','Woody & Crisp'],['Warm','Royal Amber & Oud']].map(([k,v])=>`<button class="qp${quiz.mood===k?' on':''}" data-qmood="${k}">${v}</button>`).join('')}
+        </div>
+      </div>
+      <div class="quiz-step" style="margin-bottom:0">
+        <label class="ql">3. Primary Occasion</label>
+        <div class="q-pills">
+          ${[['daily','Daily & Office'],['night','Date Night & Dusk'],['festive','Festive & Weddings']].map(([k,v])=>`<button class="qp${quiz.occ===k?' on':''}" data-qocc="${k}">${v}</button>`).join('')}
+        </div>
+      </div>
+    </div>
+    <div class="finder-res" id="finder-res">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <span class="eyebrow left">Curated For You</span>
+        <small class="mu">Instant recommendation</small>
+      </div>
+      ${ms.map(p=>`
+      <div class="match-card">
+        <a href="#product-${p.id}"><img src="${IMG[p.id]}" alt="${alt(p)}"></a>
+        <div>
+          <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline">
+            <a href="#product-${p.id}"><h3 style="font-size:21px">${p.n}</h3></a>
+            <b style="color:var(--gold)">${R(p.p)}</b>
+          </div>
+          <p class="mu" style="font-size:13px;margin:2px 0 8px">${p.conc} &bull; ${p.top}</p>
+          <div class="row" style="gap:8px">
+            <button class="btn sm-b" data-add="${p.id}">Add to bag</button>
+            <a class="btn o sm-b" href="#product-${p.id}">View notes</a>
+          </div>
+        </div>
+      </div>`).join('')}
+    </div>
+  </div>`;
+};
+
+const home=()=>`
+<section class="hero">
+  <div class="w hero-g">
+    <div class="hero-t">
+      <span class="eyebrow left">Perfume &amp; Attar Atelier</span>
+      <h1>Crafted in Gold.<br>Worn as <em>Signature.</em></h1>
+      <p class="lead">High-concentration Eau de Parfums (20–25% oil) and 100% alcohol-free attars, blended with European aromatics and aged Indian botanicals for lasting skin projection.</p>
+      <div class="row">
+        <a class="btn" data-cat="spray" href="#shop">Shop Perfumes</a>
+        <a class="btn g" data-cat="attar" href="#shop">Explore Pure Attars</a>
+        <button class="btn o" data-scroll="finder">Scent Finder</button>
+      </div>
+      <div class="hero-metrics">
+        <div><b>22–25%</b><span>Pure Fragrance Oil</span></div>
+        <div><b>10–14 Hr</b><span>Tested Longevity</span></div>
+        <div><b>4.9 &#9733;</b><span>1,400+ Verified Reviews</span></div>
+      </div>
+    </div>
+    <div class="hero-stage">
+      <div class="arch-frame">
+        <div class="arch-inner">
+          ${HS.map(([i,c],k)=>`
+          <a class="hsl${k?'':' on'}" href="#product-${i}">
+            <img src="${IMG[i]}" alt="${alt(by(i))}">
+            <span class="hc">
+              <span><strong>${by(i).n}</strong><small>${c}</small></span>
+              <span class="price-tag">${R(by(i).p)}</span>
+            </span>
+          </a>`).join('')}
+          <div class="hd3">${HS.map((x,k)=>`<button aria-label="Show featured scent ${k+1}"${k?'':' class="on"'}></button>`).join('')}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="pts">
+  <div class="w pts-g">
+    <div class="pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8 5.8 21.3l2.4-7.4L2 9.4h7.6z"/></svg><span>22–25% Luxury Oil Concentration</span></div>
+    <div class="pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>IFRA Certified &amp; Alcohol-Free Attars</span></div>
+    <div class="pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><span>Free Shipping Above Rs 999</span></div>
+    <div class="pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 110-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 100-5C13 2 12 7 12 7z"/></svg><span>Free 2ml Vial Above Rs 1,499</span></div>
+  </div>
+</div>
+
+<section class="w sec">
+  <div class="tiles">
+    <a class="tile" data-cat="spray" href="#shop">
+      <img src="${IMG['million-dreams']}" alt="Meè & U Perfume Sprays" loading="lazy">
+      <div class="tile-c">
+        <div><small>French-Style Eau de Parfum</small><span>Perfume Sprays (30ml)</span></div>
+        <span class="arrow">&rarr;</span>
+      </div>
+    </a>
+    <a class="tile" data-cat="attar" href="#shop">
+      <img src="${IMG['royal-shaikh']}" alt="Meè & U Pure Attar Roll-Ons" loading="lazy">
+      <div class="tile-c">
+        <div><small>100% Alcohol-Free Concentrated Oil</small><span>Pure Attar Roll-Ons (6ml)</span></div>
+        <span class="arrow">&rarr;</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="w sec">
+  <div class="sh">
+    <div>
+      <span class="eyebrow left">Olfactory Families</span>
+      <h2 style="margin-top:6px">Shop by scent profile</h2>
+    </div>
+    <a class="link-u" href="#shop">View full wardrobe</a>
+  </div>
+  <div class="fam">
+    ${fam.map(([f,i,subt])=>`<button class="fm" data-fam="${f}"><img src="${IMG[i]}" alt="${f} fragrance family"><strong>${f}</strong><small>${subt}</small></button>`).join('')}
+  </div>
+</section>
+
+<section class="w sec">
+  <div class="sh">
+    <div>
+      <span class="eyebrow left">Curated Editions</span>
+      <h2 style="margin-top:6px">Bestselling sprays &amp; attars</h2>
+      <p>Small-batch macerated for smooth projection from first spritz to dry-down.</p>
+    </div>
+    <a class="link-u" href="#shop">See all 12 scents</a>
+  </div>
+  <div class="g4">${[P[0],P[1],P[3],P[4],P[7],P[9],P[6],P[5]].map(card).join('')}</div>
+</section>
+
+<section class="finder-band" id="finder">
+  <div class="w">${renderFinder()}</div>
+</section>
+
+<section class="w sec" id="combos">
+  <div class="sh">
+    <div>
+      <span class="eyebrow left">The Art of Layering</span>
+      <h2 style="margin-top:6px">Signature layering duos &amp; gift sets</h2>
+      <p>Inspired by bespoke perfumery: anchor an alcohol-free attar on skin and mist an EDP over fabric for unmatched depth.</p>
+    </div>
+  </div>
+  <div class="combo-grid">
+    ${COMBOS.map(c=>`
+    <article class="combo-card">
+      <div class="combo-th">${c.items.map(id=>`<img src="${IMG[id]}" alt="${by(id).n}">`).join('')}</div>
+      <span class="combo-tag">${c.tag}</span>
+      <h3>${c.title}</h3>
+      <p>${c.desc}</p>
+      <div class="combo-foot">
+        <div><b style="font-size:20px">${R(c.price)}</b> <s class="mu" style="font-size:14px">${R(c.old)}</s></div>
+        <button class="btn sm-b" data-combo="${c.id}">Add set</button>
+      </div>
+    </article>`).join('')}
+  </div>
+</section>
+
+<section class="w sec">
+  <div class="sh">
+    <div>
+      <span class="eyebrow left">In Motion</span>
+      <h2 style="margin-top:6px">Watch &amp; shop</h2>
+      <p>Tap any reel to explore wear tests, blind price reactions, and layering rituals.</p>
+    </div>
+    <a class="link-u" href="${IG}" target="_blank" rel="noopener">@meeu.perfumes</a>
+  </div>
+  <div class="rr">${RL.map((r,i)=>`<button class="rt" data-reel="${i}" aria-label="Play preview: ${r.t}"><img src="${IMG[r.cov]}" alt=""><span class="pl" aria-hidden="true">&#9654;</span><span class="mt"><b>${r.t}</b>${by(r.pid).n} &bull; ${R(by(r.pid).p)}</span></button>`).join('')}</div>
+</section>
+
+<section class="w sec">
+  <div class="sh">
+    <div>
+      <span class="eyebrow left">Our Craft</span>
+      <h2 style="margin-top:6px">Why Meè &amp; U endures on skin</h2>
+    </div>
+    <a class="link-u" href="#about">Read our story</a>
+  </div>
+  <div class="craft-g">
+    <div class="craft-c">
+      <span class="eyebrow left">01 · Provenance</span>
+      <h3>Kannauj &amp; Grasse Heritage</h3>
+      <p>We unite cold-pressed Mediterranean citruses and French musks with traditional Indian sandalwood, Kannauj rose, and Assam agarwood.</p>
+    </div>
+    <div class="craft-c">
+      <span class="eyebrow left">02 · Maceration</span>
+      <h3>30-Day Small-Batch Aging</h3>
+      <p>Every batch rests in temperature-controlled dark glass vessels for 30 days before bottling, rounding sharp edges into a velvety trail.</p>
+    </div>
+    <div class="craft-c">
+      <span class="eyebrow left">03 · Skin Purity</span>
+      <h3>IFRA Compliant &amp; Alcohol-Free Options</h3>
+      <p>All 6ml attar roll-ons are 100% alcohol-free and gentle on sensitive skin, while our 30ml EDPs use cosmetic-grade extra-neutral spirit.</p>
+    </div>
+  </div>
+</section>
+
+<section class="w sec">
+  <div class="sh">
+    <div>
+      <span class="eyebrow left">Client Love</span>
+      <h2 style="margin-top:6px">Worn &amp; reviewed across India</h2>
+    </div>
+  </div>
+  <div class="rv">
+    ${REVIEWS.map(r=>`
+    <article class="rv-card">
+      <span class="rating-s">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+      <blockquote>${r.q}</blockquote>
+      <div class="rv-auth"><span><b>${r.n}</b> &bull; ${r.c}</span><span>${r.p}</span></div>
+    </article>`).join('')}
+  </div>
+</section>
+
+<section class="w sec">
+  <div class="sh">
+    <div>
+      <span class="eyebrow left">Community</span>
+      <h2 style="margin-top:6px">On Instagram @meeu.perfumes</h2>
+    </div>
+    <a class="link-u" href="${IG}" target="_blank" rel="noopener">Follow us</a>
+  </div>
+  <div class="igg">${P.slice(6).map(p=>`<a href="${IG}" target="_blank" rel="noopener" aria-label="View ${p.n} on Instagram"><img src="${IMG[p.id]}" alt="${p.n}" loading="lazy"></a>`).join('')}</div>
+</section>
+
+<section class="news">
+  <div class="w">
+    <span class="eyebrow">The Private List</span>
+    <h2 style="margin-top:10px">Receive early access &amp; seasonal drops</h2>
+    <p class="mu" style="max-width:48ch;margin:8px auto 0">Join for private invitations to limited Oud harvests, festive gift coffrets, and 10% off your first order.</p>
+    <form id="nf" class="row" style="justify-content:center">
+      <input type="email" required aria-label="Email address" placeholder="Enter your email address" style="flex:1 1 260px">
+      <button class="btn g" type="submit">Join List</button>
+    </form>
+    <p id="ns" class="mu" aria-live="polite" style="margin:6px 0 0"></p>
+  </div>
+</section>`;
+
+const shop=()=>{
+  let l=P.filter(p=>(flt.t==='all'||p.t===flt.t)&&(!flt.f||p.f===flt.f));
+  if(flt.s==='lo')l=[...l].sort((a,b)=>a.p-b.p);
+  if(flt.s==='hi')l=[...l].sort((a,b)=>b.p-a.p);
+  if(flt.s==='rate')l=[...l].sort((a,b)=>b.rev-a.rev);
+  return `
+  <section class="w pg">
+    <p class="crumb"><a href="#home">Home</a> / Shop</p>
+    <span class="eyebrow left">The Wardrobe</span>
+    <h1 style="margin-top:6px">All Fragrances</h1>
+    <p class="mu" style="margin:8px 0 0">Explore ${l.length} fine fragrance${l.length===1?'':'s'} crafted in small batches.</p>
+    ${flt.f?`<p style="margin:14px 0 0"><span class="pd-pill">Scent family: <b>${flt.f}</b> <button class="x" data-fam="" style="min-height:0;margin-left:6px">&times; Clear</button></span></p>`:''}
+    <div class="bar">
+      <div class="chips">
+        ${[['all','All (12)'],['spray','Perfume Sprays (6)'],['attar','Pure Attars (6)']].map(([k,v])=>`<button class="chip${flt.t===k?' on':''}" data-flt="${k}">${v}</button>`).join('')}
+        ${fam.map(([f])=>`<button class="chip${flt.f===f?' on':''}" data-fam="${flt.f===f?'':f}">${f}</button>`).join('')}
+      </div>
+      <label style="display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600">Sort
+        <select data-sort>
+          ${[['f','Featured'],['rate','Most Popular'],['lo','Price: Low to High'],['hi','Price: High to Low']].map(([k,v])=>`<option value="${k}"${flt.s===k?' selected':''}>${v}</option>`).join('')}
+        </select>
+      </label>
+    </div>
+    <div class="g4">${l.map(card).join('')}</div>
+  </section>`;
+};
+
+const prod=p=>{
+  const pair=by(p.pair);
+  return `
+  <section class="w pg">
+    <p class="crumb"><a href="#home">Home</a> / <a href="#shop">Shop</a> / ${p.n}</p>
+    <div class="pd">
+      <div class="pd-media">
+        <div class="ph">
+          <img src="${IMG[p.id]}" alt="${alt(p)}">
+          <span class="bd">${p.badge}</span>
+          <span class="bd-r">${off(p)}% Off</span>
+        </div>
+        <div class="pd-badges">
+          <span class="pd-pill">${p.conc}</span>
+          <span class="pd-pill">${p.f} Family</span>
+          <span class="pd-pill">Ideal for: ${p.occ}</span>
+        </div>
+      </div>
+      <div>
+        <span class="eyebrow left">${TL[p.t]}</span>
+        <h1 style="font-size:clamp(38px,5vw,58px);margin-top:8px">${p.n}</h1>
+        <p style="margin:8px 0 0;font-size:14.5px"><span class="rating-s">&#9733;&#9733;&#9733;&#9733;&#9733; ${p.rate}</span> <span class="mu">(${p.rev} verified reviews)</span></p>
+        <p class="pp"><b>${R(p.p)}</b> <s>${R(p.o)}</s> <span class="off">Save ${off(p)}%</span></p>
+        <p style="margin:0 0 18px">${p.d}</p>
+
+        <div class="pyramid">
+          <div class="pyr-title">Olfactory Fragrance Pyramid</div>
+          <div class="pyr-row"><b>Top Notes</b><span>${p.top}</span></div>
+          <div class="pyr-row"><b>Heart Notes</b><span>${p.heart}</span></div>
+          <div class="pyr-row"><b>Base Notes</b><span>${p.base}</span></div>
+        </div>
+
+        <div class="perf-grid">
+          <div class="perf-box"><small>Longevity</small><b>${p.long}</b><div class="meter"><i style="width:${p.longPct}%"></i></div></div>
+          <div class="perf-box"><small>Projection</small><b>${p.sillage}</b><div class="meter"><i style="width:${Math.min(100,p.longPct-5)}%"></i></div></div>
+          <div class="perf-box"><small>Occasion</small><b>${p.occ}</b><div class="meter"><i style="width:88%"></i></div></div>
+        </div>
+
+        <div class="row" style="margin:22px 0">
+          <div class="qty"><button data-q="-1" aria-label="Decrease quantity">&minus;</button><span id="q">${qv}</span><button data-q="1" aria-label="Increase quantity">+</button></div>
+          <button class="btn" data-addq="${p.id}">Add to bag</button>
+          <button class="btn g" data-buy="${p.id}">Buy now</button>
+        </div>
+
+        ${pair?`
+        <div class="pair-box">
+          <a href="#product-${pair.id}"><img src="${IMG[pair.id]}" alt="${pair.n}"></a>
+          <div style="flex:1">
+            <small class="eyebrow left" style="font-size:10.5px">Master Perfumer Layering Tip</small>
+            <div style="font-weight:600;margin-top:2px">Pair with ${pair.n} (${R(pair.p)})</div>
+            <p class="mu" style="margin:2px 0 0;font-size:13px">${p.pairNote}</p>
+          </div>
+          <button class="btn o sm-b" data-add="${pair.id}">+ Pair</button>
+        </div>`:''}
+
+        <div class="row" style="margin:18px 0 6px">
+          <label class="f" style="flex:1 1 200px">Check Delivery Pincode<input id="pin" inputmode="numeric" maxlength="6" placeholder="e.g. 400001"></label>
+          <button class="btn o" data-pin style="align-self:flex-end">Check</button>
+        </div>
+        <p id="pinr" class="mu" aria-live="polite" style="font-size:14px;margin:4px 0 18px"></p>
+
+        <details open>
+          <summary>How to apply &amp; layer for maximum longevity</summary>
+          <p>${p.t==='attar'?'Glide a single drop onto warm pulse points (inner wrists, behind ears, collarbone) without rubbing so the delicate top notes stay intact.':'Mist 2–4 sprays from 15cm onto hydrated skin and shirt collar. For 12+ hour projection, anchor with a matching Meè &amp; U attar first.'}</p>
+        </details>
+        <details>
+          <summary>Formulation &amp; IFRA safety</summary>
+          <p>${p.t==='attar'?'100% alcohol-free pure perfume oil in a skin-safe carrier base. Dermatologically gentle, paraben-free, and cruelty-free.':'Crafted with 20–25% IFRA-certified imported fragrance oils blended in cosmetic-grade extra-neutral grain spirit and aged 30 days.'}</p>
+        </details>
+        <details>
+          <summary>Shipping &amp; easy returns</summary>
+          <p>Dispatched within 24 hours from Mumbai. Complimentary shipping on orders above Rs 999. 7-day hassle-free exchange on unopened boxes.</p>
+        </details>
+      </div>
+    </div>
+
+    <div class="sh" style="margin-top:68px">
+      <div><span class="eyebrow left">Complete The Wardrobe</span><h2 style="margin-top:6px">You may also like</h2></div>
+    </div>
+    <div class="g4">${P.filter(x=>x.id!==p.id&&x.t===p.t).slice(0,4).map(card).join('')}</div>
+  </section>`;
+};
+
+const sum=()=>{
+  const s=sub(),h=ship();
+  return `<div class="sm"><span>Subtotal</span><span>${R(s)}</span></div>
+  <div class="sm"><span>Shipping</span><span>${h?R(h):'<b style="color:var(--sage)">Free</b>'}</span></div>
+  ${s>=1499?`<div class="sm"><span>Complimentary 2ml Sample</span><span style="color:var(--sage);font-weight:600">Included</span></div>`:''}
+  <div class="sm t"><span>Total</span><span>${R(s+h)}</span></div>`;
+};
+
+const shipMeter=()=>{
+  const s=sub(),need=FREE-s,pct=Math.min(100,Math.round((s/FREE)*100));
+  return `<div class="ship-bar">${need>0?`Add <b>${R(need)}</b> more for <b>Free Shipping</b>`:`<b>Unlocked!</b> Free shipping on your order ${s>=1499?'+ complimentary 2ml vial':''}`}<div class="ship-prog"><i style="width:${pct}%"></i></div></div>`;
+};
+
+const cartV=()=>{
+  const ids=Object.keys(cart);
+  if(!ids.length)return `<section class="w pg"><span class="eyebrow left">Shopping Bag</span><h1 style="margin-top:6px">Your bag is empty</h1><p class="mu">Explore our Eau de Parfums and pure alcohol-free attars to build your signature wardrobe.</p><a class="btn" href="#shop">Shop all fragrances</a></section>`;
+  return `
+  <section class="w pg">
+    <p class="crumb"><a href="#home">Home</a> / Bag</p>
+    <h1 style="margin-bottom:24px">Your Bag</h1>
+    <div class="two">
+      <div class="m">
+        ${ids.map(i=>{const p=itemBy(i),q=cart[i];if(!p)return '';return `
+        <div class="line">
+          <img src="${p.img}" alt="${p.n}">
+          <div><a href="${p.href}"><b>${p.n}</b></a><p class="mu" style="margin:2px 0;font-size:13.5px">${p.sub}</p><p style="margin:0;font-weight:600">${R(p.p)}</p></div>
+          <div class="qty"><button data-ci="${i}" data-d="-1" aria-label="Decrease ${p.n}">&minus;</button><span>${q}</span><button data-ci="${i}" data-d="1" aria-label="Increase ${p.n}">+</button></div>
+          <div style="text-align:right"><b>${R(p.p*q)}</b><br><button class="x" data-rm="${i}" aria-label="Remove ${p.n}">Remove</button></div>
+        </div>`}).join('')}
+      </div>
+      <aside>
+        <h3 style="margin-bottom:10px">Order Summary</h3>
+        ${shipMeter()}
+        ${sum()}
+        <a class="btn g" href="#checkout" style="width:100%;margin-top:14px">Proceed to Checkout</a>
+      </aside>
+    </div>
+  </section>`;
+};
+
+const fl=(id,l,x='')=>`<label class="f">${l}<input id="${id}" name="${id}" required ${x}></label>`;
+
+const checkout=()=>{
+  if(!cnt())return cartV();
+  return `
+  <section class="w pg">
+    <p class="crumb"><a href="#cart">Bag</a> / Checkout</p>
+    <h1 style="margin-bottom:24px">Checkout</h1>
+    <div class="two">
+      <form class="m" id="co">
+        <h3 style="margin-bottom:12px">Delivery Details</h3>
+        <div class="fld">${fl('nm','Full Name','autocomplete="name" placeholder="Aarav Sharma"')}${fl('ph','Mobile Number','type="tel" pattern="[0-9]{10}" maxlength="10" inputmode="numeric" autocomplete="tel" placeholder="9820000000"')}</div>
+        <div class="fld">${fl('em','Email Address','type="email" autocomplete="email" placeholder="aarav@example.com"')}</div>
+        <div class="fld">${fl('ad','Street Address &amp; Landmark','autocomplete="street-address" placeholder="Flat 402, Gold Crest Residency, Bandra West"')}</div>
+        <div class="fld">${fl('ct','City','autocomplete="address-level2" placeholder="Mumbai"')}${fl('pc','Pincode','pattern="[0-9]{6}" maxlength="6" inputmode="numeric" autocomplete="postal-code" placeholder="400050"')}</div>
+        <label class="f" style="margin:8px 0 18px">Complimentary Gift Note (Optional)<input id="gn" name="gn" placeholder="e.g. Wishing you a radiant celebration — With love"></label>
+        <h3 style="margin:20px 0 12px">Payment Method</h3>
+        <label class="pay"><input type="radio" name="pay" value="Online" checked> Pay Online (UPI, GPay, Cards, Netbanking)</label>
+        <label class="pay"><input type="radio" name="pay" value="Cash on delivery"> Cash on Delivery (COD)</label>
+        <button class="btn g" type="submit" style="width:100%;margin-top:14px">Place Order (Demo)</button>
+        <p class="mu" style="font-size:13px;margin-top:10px">Interactive client demo checkout. Connect Razorpay / Shopify / custom API verification before production launch.</p>
+      </form>
+      <aside>
+        <h3 style="margin-bottom:12px">Your Order (${cnt()} items)</h3>
+        ${Object.keys(cart).filter(itemBy).map(i=>`<div class="sm"><span>${itemBy(i).n} &times; ${cart[i]}</span><span>${R(itemBy(i).p*cart[i])}</span></div>`).join('')}
+        <div style="border-top:1px solid var(--line);margin-top:10px;padding-top:6px"></div>
+        ${sum()}
+      </aside>
+    </div>
+  </section>`;
+};
+
+const conf=()=>{
+  if(!last)return home();
+  return `
+  <section class="w pg" style="max-width:740px">
+    <span class="eyebrow left">Order Confirmed</span>
+    <h1 style="margin-top:6px">Thank you, ${last.nm}</h1>
+    <p>Your Meè &amp; U order <b>${last.no}</b> is confirmed. A summary has been prepared for <b>${last.em}</b>.</p>
+    <div class="two" style="margin-top:22px">
+      <aside style="flex:1 1 100%">
+        ${last.items.map(x=>`<div class="sm"><span>${x[0]} &times; ${x[1]}</span><span>${R(x[2])}</span></div>`).join('')}
+        <div class="sm t"><span>Total</span><span>${R(last.total)}</span></div>
+        ${last.gn?`<p style="margin:12px 0 0;font-size:14px"><b>Gift Card Message:</b> &ldquo;${last.gn}&rdquo;</p>`:''}
+        <p class="mu" style="margin:10px 0 0;font-size:14px">Payment: ${last.pay} &bull; Delivering to ${last.ct}. Tracking updates will follow upon dispatch.</p>
+      </aside>
+    </div>
+    <a class="btn" href="#shop" style="margin-top:24px">Continue Shopping</a>
+  </section>`;
+};
+
+const about=()=>`
+<section class="w pg">
+  <p class="crumb"><a href="#home">Home</a> / Our Story</p>
+  <div class="story">
+    <img src="${IMG['royal-shaikh']}" alt="Meè & U Royal Shaikh attar with aged oud wood and spices">
+    <div>
+      <span class="eyebrow left">The House of Meè &amp; U</span>
+      <h1 style="margin:10px 0 18px">Where Kannauj Craft Meets Modern Elegance</h1>
+      <p>Founded with a simple conviction: true luxury perfumery should linger on your skin from morning meetings to midnight celebrations, without costing ten thousand rupees a bottle.</p>
+      <p class="mu">At Meè &amp; U, we bridge two worlds — crisp French-style Eau de Parfums loaded with 20–25% imported fragrance oil, and 100% alcohol-free traditional attar roll-ons macerated with oud, saffron, jasmine, and amber resin.</p>
+      <div class="craft-c" style="margin:22px 0">
+        <h3>Our Gold Standard</h3>
+        <p>Every flacon is bottled in small batches, left to mature for 30 days, and crafted with IFRA-compliant skin-safe oils tailored for warm Indian weather.</p>
+      </div>
+      <a class="btn g" href="#shop">Explore The Collection</a>
+    </div>
+  </div>
+</section>`;
+
+const contact=()=>`
+<section class="w pg">
+  <p class="crumb"><a href="#home">Home</a> / Contact</p>
+  <span class="eyebrow left">Client Concierge</span>
+  <h1 style="margin:6px 0 24px">Talk to Meè &amp; U</h1>
+  <div class="two">
+    <form class="m" id="cf">
+      <div class="fld">${fl('cn','Your Name','placeholder="Meera Kapoor"')}${fl('ce','Email','type="email" placeholder="meera@example.com"')}</div>
+      <label class="f" style="margin-bottom:14px">Message (Gifting, Bulk Orders, or Scent Advice)<textarea id="cm" required placeholder="Tell us what scent mood or gifting quantity you are looking for..."></textarea></label>
+      <button class="btn" type="submit">Send Message</button>
+      <p id="cs" class="mu" aria-live="polite" style="margin-top:10px"></p>
+    </form>
+    <aside>
+      <span class="eyebrow left">Direct Desk</span>
+      <h3 style="margin:8px 0 12px">Personal Scent Concierge</h3>
+      <p><b>WhatsApp:</b> +91 98204 51120</p>
+      <p><b>Email:</b> hello@meeuperfumes.in</p>
+      <p><b>Instagram:</b> @meeu.perfumes</p>
+      <p class="mu" style="font-size:14px">Mon–Sat, 10:00 AM to 7:00 PM IST. Custom wedding favours and corporate gifting available.</p>
+      <a class="btn g" href="https://wa.me/${WA}" target="_blank" rel="noopener" style="width:100%;margin-top:10px">Chat on WhatsApp</a>
+    </aside>
+  </div>
+</section>`;
+
+const policies=()=>`
+<section class="w pg" style="max-width:780px">
+  <p class="crumb"><a href="#home">Home</a> / Policies</p>
+  <span class="eyebrow left">Transparency &amp; Care</span>
+  <h1 style="margin:6px 0 20px">Shipping, Returns &amp; Privacy</h1>
+  <details open><summary>Shipping &amp; Delivery</summary><p>Orders are dispatched within 24–48 business hours. Metro cities typically receive delivery in 2–4 business days; rest of India in 4–6 business days. Shipping is complimentary on all orders above Rs 999.</p></details>
+  <details><summary>Returns, Exchanges &amp; Breakage Protection</summary><p>If a bottle arrives damaged in transit, share an unboxing video within 48 hours on WhatsApp (+91 98204 51120) for an instant free replacement. Unopened, sealed boxes are eligible for return within 7 days of delivery.</p></details>
+  <details><summary>Privacy Policy</summary><p>Customer delivery details and contact numbers are used strictly to process orders, provide courier tracking, and offer requested scent support. Payment credentials are never stored on our servers.</p></details>
+  <details><summary>Terms &amp; IFRA Quality Assurance</summary><p>All Meè &amp; U perfumes and attars are formulated using IFRA-compliant fragrance oils for external cosmetic use only. Store away from direct sunlight in a cool place to preserve top notes.</p></details>
+</section>`;
+
+const nf=()=>`<section class="w pg"><h1>Page not found</h1><p class="mu">The page you opened does not exist.</p><a class="btn" href="#home">Back to Home</a></section>`;
+
+const V={home,shop,cart:cartV,checkout,confirmation:conf,about,contact,policies};
+
+function render(top=true){
+  const h=(location.hash||'#home').slice(1),m=h.match(/^product-(.+)$/);
+  let p=m&&by(m[1]);
+  document.getElementById('app').innerHTML=m?(p?prod(p):nf()):(V[h]||nf)();
+  document.title=(p?p.n+' — ':'')+'Meè & U | Perfume and Attar';
+  document.querySelectorAll('#mnav a.l').forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+h));
+  document.getElementById('mnav').classList.remove('open');
+  document.getElementById('mbtn').setAttribute('aria-expanded','false');
+  if(p)track('ViewContent',{content_ids:[p.id],content_name:p.n,value:p.p,currency:'INR'});
+  if(h==='checkout'&&cnt())track('InitiateCheckout',{value:sub(),currency:'INR'});
+  if(top){qv=1;scrollTo(0,0)}
+  startHero();
+}
+
+function add(id,q=1){
+  const p=by(id);if(!p)return;
+  cart[id]=(cart[id]||0)+q;
+  save();
+  track('AddToCart',{content_ids:[id],value:p.p*q,currency:'INR'});
+  openDrawer();
+}
+
+function addCombo(cid){
+  const c=COMBOS.find(x=>x.id===cid);if(!c)return;
+  cart[cid]=(cart[cid]||0)+1;
+  save();
+  track('AddToCart',{content_ids:[cid],value:c.price,currency:'INR'});
+  toast('Added '+c.title+' to bag');
+  openDrawer();
+}
+
+function renderDrawer(){
+  const el=document.getElementById('dpb');if(!el)return;
+  const ids=Object.keys(cart).filter(itemBy);
+  el.innerHTML=ids.length
+    ? shipMeter()
+      + ids.map(i=>{const p=itemBy(i),q=cart[i];return `
+        <div class="dl">
+          <img src="${p.img}" alt="${p.n}">
+          <div>
+            <b>${p.n}</b>
+            <p class="mu" style="margin:2px 0;font-size:13px">${p.sub}</p>
+            <div class="row" style="margin-top:6px;justify-content:space-between">
+              <div class="qty"><button data-ci="${i}" data-d="-1" aria-label="Decrease ${p.n}">&minus;</button><span>${q}</span><button data-ci="${i}" data-d="1" aria-label="Increase ${p.n}">+</button></div>
+              <b>${R(p.p*q)}</b>
+            </div>
+            <button class="x" data-rm="${i}" aria-label="Remove ${p.n}" style="font-size:13px;min-height:28px">Remove</button>
+          </div>
+        </div>`}).join('')
+      + `<div style="margin-top:auto;padding-top:16px">${sum()}<a class="btn g" href="#checkout" data-dclose style="width:100%;margin-top:12px">Proceed to Checkout</a><a class="btn o" href="#cart" data-dclose style="width:100%;margin-top:8px">View Full Bag</a></div>`
+    : `<div style="padding:36px 0;text-align:center"><p class="mu">Your shopping bag is currently empty.</p><a class="btn" href="#shop" data-dclose>Explore Fragrances</a></div>`;
+}
+
+const dr=()=>document.getElementById('dr'),ov=()=>document.getElementById('rl');
+let rl=0,rf=null;
+function openDrawer(){renderDrawer();dr().hidden=false;dr().querySelector('[data-dclose]').focus()}
+function closeDrawer(){dr().hidden=true}
+const liked={};
+
+function openReel(i){
+  rl=(i+RL.length)%RL.length;
+  const r=RL[rl],p=by(r.pid);
+  if(ov().hidden)rf=document.activeElement;
+  document.getElementById('rlb').innerHTML=`
+  <div class="rv9">
+    <div class="pb" aria-hidden="true"><i></i></div>
+    <div class="rtop">
+      <img src="${IMG.logo}" alt="">
+      <div><b>@meeu.perfumes</b><br><small>${r.t}</small></div>
+      <a class="fw" href="${IG}" target="_blank" rel="noopener">Follow</a>
+      <button class="cb" data-rbag aria-label="Open bag">Bag<span class="cc2">${cnt()}</span></button>
+      <button data-rclose aria-label="Close preview">&times;</button>
+    </div>
+    ${r.video?`<video src="${r.video}" autoplay muted loop playsinline></video>`:`<img class="cv" src="${IMG[r.cov]}" alt="${r.t}"><span class="note">Interactive reel preview · Attach MP4 URL in RL config</span>`}
+    <button class="ar l" data-rprev aria-label="Previous video">&lsaquo;</button>
+    <button class="ar r" data-rnext aria-label="Next video">&rsaquo;</button>
+    <div class="rail">
+      <button class="lk" data-like aria-pressed="${!!liked[rl]}" aria-label="Like"><i>${liked[rl]?'&#9829;':'&#9825;'}</i>Like</button>
+      <a href="${r.ig}" target="_blank" rel="noopener" aria-label="Open Instagram"><i>&#8599;</i>Post</a>
+      <button data-share aria-label="Share"><i>&#10148;</i>Share</button>
+      ${r.video?`<button data-mute aria-label="Sound on or off"><i>&#128263;</i>Sound</button>`:''}
+    </div>
+    <p class="cap"><b>${r.t}.</b> ${r.c}</p>
+    <div class="tag">
+      <img src="${IMG[p.id]}" alt="">
+      <div><a href="#product-${p.id}" data-rclose><b>${p.n}</b></a><br>${R(p.p)} <s>${R(p.o)}</s></div>
+      <button class="btn g" data-add="${p.id}">Add</button>
+    </div>
+  </div>`;
+  ov().hidden=false;document.body.style.overflow='hidden';ov().querySelector('[data-rclose]').focus();
+}
+function closeReel(){ov().hidden=true;document.getElementById('rlb').innerHTML='';document.body.style.overflow='';if(rf)rf.focus()}
+
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(t._tm);t._tm=setTimeout(()=>t.classList.remove('on'),2400)};
+let ht=null;
+function startHero(){
+  clearInterval(ht);
+  const s=document.querySelectorAll('.hsl'),d=document.querySelectorAll('.hd3 button');
+  if(!s.length)return;
+  let n=0;
+  const go=k=>{n=(k+s.length)%s.length;s.forEach((x,j)=>x.classList.toggle('on',j===n));d.forEach((x,j)=>x.classList.toggle('on',j===n))};
+  d.forEach((x,j)=>x.onclick=()=>{go(j);clearInterval(ht)});
+  if(!matchMedia('(prefers-reduced-motion:reduce)').matches)ht=setInterval(()=>go(n+1),5000);
+}
+
+document.getElementById('mbtn').addEventListener('click',()=>{
+  const nav=document.getElementById('mnav');
+  const open=nav.classList.toggle('open');
+  document.getElementById('mbtn').setAttribute('aria-expanded',String(open));
+});
+
+document.addEventListener('click',e=>{
+  if(e.target.id==='dr')return closeDrawer();
+  if(e.target.id==='rl')return closeReel();
+  const t=e.target.closest('[data-add],[data-addq],[data-buy],[data-q],[data-ci],[data-rm],[data-flt],[data-pin],[data-combo],[data-reel],[data-rclose],[data-rprev],[data-rnext],[data-drawer],[data-dclose],[data-fam],[data-cat],[data-like],[data-mute],[data-share],[data-rbag],[data-qfmt],[data-qmood],[data-qocc],[data-scroll]');
+  if(!t)return;
+  const d=t.dataset;
+  if(d.add)add(d.add,1);
+  else if(d.addq)add(d.addq,qv);
+  else if(d.buy){add(d.buy,qv);closeDrawer();location.hash='checkout'}
+  else if(d.q){qv=Math.max(1,qv+ +d.q);const q=document.getElementById('q');if(q)q.textContent=qv}
+  else if(d.ci){const n=(cart[d.ci]||0)+ +d.d;if(n<1)delete cart[d.ci];else cart[d.ci]=n;save();if(location.hash==='#cart')render(false)}
+  else if(d.rm){delete cart[d.rm];save();if(location.hash==='#cart')render(false)}
+  else if(d.flt){flt.t=d.flt;render(false)}
+  else if('pin' in d){const v=document.getElementById('pin').value.trim();document.getElementById('pinr').textContent=/^\d{6}$/.test(v)?'Express delivery available to '+v+'. Estimated arrival: 2–4 business days.':'Please enter a valid 6-digit Indian pincode.'}
+  else if(d.combo)addCombo(d.combo);
+  else if('reel' in d)openReel(+d.reel);
+  else if('rclose' in d)closeReel();
+  else if('rprev' in d)openReel(rl-1);
+  else if('rnext' in d)openReel(rl+1);
+  else if('drawer' in d)openDrawer();
+  else if('dclose' in d)closeDrawer();
+  else if('fam' in d){flt.f=d.fam;flt.t='all';if(location.hash==='#shop')render(false);else location.hash='shop'}
+  else if('cat' in d){flt.t=d.cat;flt.f='';if(location.hash==='#shop')render(false);else location.hash='shop'}
+  else if('like' in d){liked[rl]=!liked[rl];t.setAttribute('aria-pressed',!!liked[rl]);t.firstChild.innerHTML=liked[rl]?'&#9829;':'&#9825;'}
+  else if('mute' in d){const v=ov().querySelector('video');if(v){v.muted=!v.muted;toast(v.muted?'Sound off':'Sound on')}}
+  else if('share' in d){const u=location.href;if(navigator.share)navigator.share({title:'Meè & U — '+RL[rl].t,url:u}).catch(()=>{});else{try{navigator.clipboard.writeText(u);toast('Link copied')}catch(x){toast('Copy not available')}}}
+  else if('rbag' in d)openDrawer();
+  else if(d.qfmt||d.qmood||d.qocc){
+    if(d.qfmt)quiz.fmt=d.qfmt;
+    if(d.qmood)quiz.mood=d.qmood;
+    if(d.qocc)quiz.occ=d.qocc;
+    const fbox=document.getElementById('finder');
+    if(fbox)fbox.innerHTML=`<div class="w">${renderFinder()}</div>`;
+  }
+  else if(d.scroll){
+    e.preventDefault();
+    const go=()=>{const el=document.getElementById(d.scroll);if(el)el.scrollIntoView({behavior:'smooth'})};
+    if(location.hash&&location.hash!=='#home'){location.hash='home';setTimeout(go,80)}else go();
+  }
+});
+
+document.addEventListener('change',e=>{if(e.target.matches('[data-sort]')){flt.s=e.target.value;render(false)}});
+
+document.addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=e.target;
+  if(f.id==='co'){
+    const items=Object.keys(cart).filter(itemBy).map(i=>[itemBy(i).n,cart[i],itemBy(i).p*cart[i]]),total=sub()+ship();
+    last={no:'MU'+String(Date.now()).slice(-6),nm:f.nm.value.trim().split(' ')[0]||'Guest',em:f.em.value,ct:f.ct.value,gn:f.gn?f.gn.value.trim():'',pay:f.pay.value==='Online'?'Paid online (Demo)':'Cash on delivery',items,total};
+    track('Purchase',{value:total,currency:'INR'});
+    cart={};save();location.hash='confirmation';render();
+  }
+  if(f.id==='cf'){document.getElementById('cs').textContent='Thank you! Our fragrance concierge will reply within 1 business day (demo).';f.reset()}
+  if(f.id==='nf'){document.getElementById('ns').textContent='Welcome to the Meè & U Private List. Use code GOLD10 at launch.';f.reset()}
+});
+
+document.addEventListener('animationend',e=>{if(e.target.closest('.pb')&&!ov().hidden)openReel(rl+1)});
+document.addEventListener('keydown',e=>{
+  if(!dr().hidden){if(e.key==='Escape')closeDrawer();return}
+  if(!ov().hidden){if(e.key==='Escape')closeReel();if(e.key==='ArrowRight')openReel(rl+1);if(e.key==='ArrowLeft')openReel(rl-1)}
+});
+let ty=0;
+document.addEventListener('touchstart',e=>{if(!ov().hidden)ty=e.touches[0].clientY},{passive:true});
+document.addEventListener('touchend',e=>{if(ov().hidden)return;const dy=ty-e.changedTouches[0].clientY;if(Math.abs(dy)>70)openReel(rl+(dy>0?1:-1))},{passive:true});
+window.addEventListener('hashchange',()=>render());
+
+document.getElementById('lg').src=IMG.logo;
+document.getElementById('wa').href='https://wa.me/'+WA;
+upd();
+render();
+</script>
+</body>
+</html>
